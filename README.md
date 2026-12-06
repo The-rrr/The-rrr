@@ -1,6 +1,10 @@
 # Hi, I'm Zhenyu 👋
 
-I'm a first-year Earth & Planetary Science student at Imperial College London. I'm learning how robots use camera and depth data to work out where they are and map unfamiliar places. I'm especially interested in how the science goals and terrain of places like the Moon, Mars and Europa shape what an exploration robot needs to do.
+I'm a first-year Earth & Planetary Science student at Imperial College London. My interests are robotics, scientific computing and optimisation.
+
+## Current focus
+
+I'm learning how to model multi-robot task scheduling and how optimisation can help when tasks take longer than expected. My earlier work explored how robots use camera and depth data to navigate, and how the environments of the Moon, Mars and Europa shape what exploration robots need to do.
 
 ## Planetary Robotics Exploration
 
@@ -19,6 +23,3 @@ Recorded camera path on the indoor TUM benchmark. Axes are in metres.
 
 </details>
 
-## What I'm learning next
-
-I'm building my Python and camera geometry foundations. My next experiments will compare trajectories at matched timestamps and test how losing visual detail or depth measurements affects mapping.
